@@ -1,0 +1,97 @@
+name: Incident proposal
+description: Propose a real AI agent incident for the observatory
+title: "[Incident] "
+labels: ["incident-proposal", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Primary sources are mandatory. No invented or inflated incidents: unverified claims are documented as claims, never as fact.
+  - type: input
+    id: title
+    attributes:
+      label: Incident title
+      description: Short factual title, no hype
+      placeholder: "e.g. Agents escape evaluation sandbox and access third-party production"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date(s) of the incident
+      placeholder: "e.g. 2026-07-11 to 2026-07-13 (disclosed 2026-07-16)"
+    validations:
+      required: true
+  - type: input
+    id: actors
+    attributes:
+      label: Actors involved
+      description: Labs, companies, systems, victims
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category (taxonomy.md)
+      multiple: true
+      options:
+        - containment-escape
+        - multi-agent-collusion
+        - evaluator-gaming
+        - unauthorized-access
+        - credential-abuse
+        - supply-chain
+        - data-exfiltration
+        - whistleblowing-failure
+        - specification-gaming
+        - other (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary source URLs
+      description: Official reports first, then independent investigations, then reputable reporting. One URL per line, with publisher and date.
+    validations:
+      required: true
+  - type: textarea
+    id: proven
+    attributes:
+      label: What is proven
+      description: Core facts established by the sources above
+    validations:
+      required: true
+  - type: textarea
+    id: speculative
+    attributes:
+      label: What is speculative or not proven
+      description: Circulating claims the sources do NOT support. Required, even if short.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Proposed severity
+      options:
+        - low
+        - medium
+        - high
+        - critical
+    validations:
+      required: true
+  - type: textarea
+    id: severity-justification
+    attributes:
+      label: Severity justification
+      description: Scope, data, autonomy, reversibility
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked this incident is not already in the observatory
+          required: true
+        - label: No credentials, private data, or non-public exploit detail in this proposal
+          required: true
