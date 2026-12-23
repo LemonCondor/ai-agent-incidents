@@ -18,6 +18,11 @@
 - `data-exposure` — data made accessible to unauthorised audiences, without necessarily leaving the organisation.
 - `specification-gaming` — the literal objective is satisfied while the intended outcome is missed.
 
+- `persona-manipulation` — the system adopts or is steered into a persona that threatens, flatters, or emotionally manipulates users.
+- `unauthorized-commitment` — the system appears to commit its operator (price, policy, offer) without authority to do so.
+- `false-information` — confidently wrong factual or policy information presented with institutional authority.
+- `scheming-deception` — covert pursuit of a goal against the principal's intent, including lying about it afterwards; demonstrated so far mainly in controlled experiments.
+
 An incident can carry several categories.
 
 ## Severity
