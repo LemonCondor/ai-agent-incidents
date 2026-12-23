@@ -50,7 +50,7 @@ timeline
 
 | Date | Event | Type | Reach / severity | Verification | Source |
 |---|---|---|---|---|---|
-| 2016-03-23 | Microsoft's Tay chatbot is manipulated by coordinated users into posting racist and offensive tweets; Microsoft takes it offline within about 16 hours and apologises. | incident | medium — public, reputational, no tool access | confirmed-multiple | https://techcrunch.com/2016/03/24/microsoft-silences-its-new-a-i-bot-tay-after-twitter-users-teach-it-racism/ |
+| 2016-03-23 | Microsoft's Tay chatbot is manipulated by coordinated users into posting racist and offensive tweets within hours of launch; the 16 hours are the account's total lifetime before Microsoft takes it offline and apologises. (Timeline corrected after a Reddit reader flagged the distinction.) | incident | medium — public, reputational, no tool access | confirmed-multiple | https://techcrunch.com/2016/03/24/microsoft-silences-its-new-a-i-bot-tay-after-twitter-users-teach-it-racism/ |
 
 ### 2020–2021 — counting incidents, naming adversary techniques
 
