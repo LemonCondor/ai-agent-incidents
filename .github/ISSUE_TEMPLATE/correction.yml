@@ -1,0 +1,33 @@
+name: Correction
+description: Correct a factual error in an existing entry
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry concerned
+      description: File path or URL of the incident entry
+      placeholder: "incidents/2026-07-hugging-face-openai-agents.md"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the entry currently says
+      description: Quote the exact passage
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source proving the correction
+      description: Exact URL, publisher, date. Primary source preferred.
+    validations:
+      required: true
