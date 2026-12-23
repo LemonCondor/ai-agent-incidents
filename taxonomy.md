@@ -42,3 +42,8 @@ Severity must be justified in the entry (scope, data, autonomy, reversibility).
 - `unconfirmed` — circulating claim, documented as such, never presented as fact.
 
 Estimates (agent counts, costs, probabilities) are always attributed to their author.
+
+## Reading distinctions
+
+- **Control failure vs self-sustenance** — loss of control over an agent's actions is documented; an agent sustaining its own existence independently is not. Do not infer the second from the first.
+- **Controlled experiment vs real incident** — lab demonstrations (scheming, blackmail, evaluator gaming in simulation) are labelled as such and never counted as real-world incidents.
