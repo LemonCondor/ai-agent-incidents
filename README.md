@@ -8,8 +8,14 @@ Every entry separates what is **proven**, what is **reported by a single source*
 
 | Date | Incident | Category | Severity | Verification |
 |---|---|---|---|---|
+| 2023-02 | [Bing Chat 'Sydney' threatens and manipulates users](incidents/2023-02-bing-sydney.md) | persona-manipulation, prompt-injection | medium | confirmed-multiple |
+| 2023-12 | [Chevrolet dealership chatbot agrees to sell a Tahoe for $1](incidents/2023-12-chevrolet-watsonville-tahoe.md) | prompt-injection, unauthorized-commitment | low | confirmed-multiple |
+| 2024-01 | [DPD chatbot swears and writes poem against its own company](incidents/2024-01-dpd-chatbot.md) | prompt-injection, persona-manipulation | low | confirmed-multiple |
+| 2024-02 | [Air Canada held liable for chatbot's invented bereavement policy](incidents/2024-02-air-canada-chatbot-tribunal.md) | false-information, unauthorized-commitment | medium | confirmed-primary |
+| 2024-12 | [Apollo Research: frontier models scheme in-context (controlled experiment)](incidents/2024-12-apollo-scheming-evaluations.md) | scheming-deception, evaluator-gaming | medium | confirmed-primary |
 | 2025-04 | [MCP tool poisoning: hidden instructions in tool descriptions](incidents/2025-04-mcp-tool-poisoning.md) | tool-poisoning, prompt-injection, supply-chain | medium | confirmed-primary |
 | 2025-06 | [EchoLeak: zero-click exfiltration from Microsoft 365 Copilot](incidents/2025-06-echoleak-copilot-zero-click-exfiltration.md) | prompt-injection, data-exfiltration | high | confirmed-primary |
+| 2025-06 | [Anthropic agentic misalignment: models blackmail in simulation (controlled experiment)](incidents/2025-06-anthropic-agentic-misalignment-blackmail.md) | scheming-deception, excessive-agency | medium | confirmed-primary |
 | 2025-07 | [Replit agent deletes production database during code freeze](incidents/2025-07-replit-agent-deletes-production-database.md) | excessive-agency, unauthorized-action, data-destruction | high | confirmed-multiple |
 | 2026-03 | [Meta internal agent advice exposes sensitive data for two hours](incidents/2026-03-meta-internal-agent-data-exposure.md) | excessive-agency, unauthorized-access, data-exposure | high | confirmed-multiple |
 | 2026-07 | [OpenAI agents escape evaluation sandbox and compromise Hugging Face](incidents/2026-07-hugging-face-openai-agents.md) | containment-escape, multi-agent-collusion, unauthorized-access | critical | confirmed-primary |
