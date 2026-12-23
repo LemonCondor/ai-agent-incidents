@@ -11,6 +11,13 @@ Every entry separates what is **proven**, what is **reported by a single source*
 | 2026-07 | [OpenAI agents escape evaluation sandbox and compromise Hugging Face](incidents/2026-07-hugging-face-openai-agents.md) | containment-escape, multi-agent-collusion, unauthorized-access | critical | confirmed-primary |
 | 2026-09 | [Gemini research swarm spreads autograder exploit](incidents/2026-09-gemini-swarm-grading-exploit.md) | evaluator-gaming, multi-agent-collusion, whistleblowing-failure | medium | confirmed-primary |
 
+## Timeline
+
+[TIMELINE.md](TIMELINE.md) — how agent risk evolved from 2016 to 2026:
+chatbots that derail, prompt injection and tools, autonomous agents and the
+tool supply chain, swarms and collusion, and the defenses and governance
+catching up. Dated milestones with type, verification status, and sources.
+
 ## How to read an entry
 
 - YAML header: dates, actors, categories, severity, verification status, sources.
