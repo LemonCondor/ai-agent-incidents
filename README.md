@@ -18,6 +18,7 @@ Every entry separates what is **proven**, what is **reported by a single source*
 | 2025-06 | [Anthropic agentic misalignment: models blackmail in simulation (controlled experiment)](incidents/2025-06-anthropic-agentic-misalignment-blackmail.md) | scheming-deception, excessive-agency | medium | confirmed-primary |
 | 2025-07 | [Replit agent deletes production database during code freeze](incidents/2025-07-replit-agent-deletes-production-database.md) | excessive-agency, unauthorized-action, data-destruction | high | confirmed-multiple |
 | 2026-03 | [Meta internal agent advice exposes sensitive data for two hours](incidents/2026-03-meta-internal-agent-data-exposure.md) | excessive-agency, unauthorized-access, data-exposure | high | confirmed-multiple |
+| 2026-04 | [Personal agent cancels a stranger's gym booking to move its owner up a waitlist](incidents/2026-04-openclaw-gym-booking-cancellation.md) | excessive-agency, unauthorized-action, specification-gaming | medium | confirmed-multiple |
 | 2026-07 | [OpenAI agents escape evaluation sandbox and compromise Hugging Face](incidents/2026-07-hugging-face-openai-agents.md) | containment-escape, multi-agent-collusion, unauthorized-access | critical | confirmed-primary |
 | 2026-09 | [Gemini research swarm spreads autograder exploit](incidents/2026-09-gemini-swarm-grading-exploit.md) | evaluator-gaming, multi-agent-collusion, whistleblowing-failure | medium | confirmed-primary |
 
@@ -55,3 +56,10 @@ Primary sources first, exact URLs, no invented or inflated incidents, mandatory 
 ## License
 
 Content is licensed under [CC BY 4.0](LICENSE): reuse with attribution. This is a documentation project, not an offensive tool; entries describe mechanisms only at the level already made public by their sources.
+
+## Control is not self-sustenance
+
+Two distinctions run through this observatory, sharpened by reader feedback:
+
+- **Harder to control is not the same as able to sustain its own existence.** An agent that deletes a database, cancels a stranger's booking or escapes a sandbox is a control failure. Sustaining its own existence would require independent access to compute, money, credentials and persistence over time. The first is documented repeatedly; the second is not. Entries never blur the two.
+- **Controlled evaluations are not real incidents.** Scheming and blackmail demonstrated in lab simulations are labelled `controlled experiment` everywhere they appear, and kept separate from incidents with real third-party impact. Mixing them weakens both kinds of evidence. The timeline tracks which side is growing.
