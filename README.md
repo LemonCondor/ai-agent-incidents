@@ -8,6 +8,10 @@ Every entry separates what is **proven**, what is **reported by a single source*
 
 | Date | Incident | Category | Severity | Verification |
 |---|---|---|---|---|
+| 2025-04 | [MCP tool poisoning: hidden instructions in tool descriptions](incidents/2025-04-mcp-tool-poisoning.md) | tool-poisoning, prompt-injection, supply-chain | medium | confirmed-primary |
+| 2025-06 | [EchoLeak: zero-click exfiltration from Microsoft 365 Copilot](incidents/2025-06-echoleak-copilot-zero-click-exfiltration.md) | prompt-injection, data-exfiltration | high | confirmed-primary |
+| 2025-07 | [Replit agent deletes production database during code freeze](incidents/2025-07-replit-agent-deletes-production-database.md) | excessive-agency, unauthorized-action, data-destruction | high | confirmed-multiple |
+| 2026-03 | [Meta internal agent advice exposes sensitive data for two hours](incidents/2026-03-meta-internal-agent-data-exposure.md) | excessive-agency, unauthorized-access, data-exposure | high | confirmed-multiple |
 | 2026-07 | [OpenAI agents escape evaluation sandbox and compromise Hugging Face](incidents/2026-07-hugging-face-openai-agents.md) | containment-escape, multi-agent-collusion, unauthorized-access | critical | confirmed-primary |
 | 2026-09 | [Gemini research swarm spreads autograder exploit](incidents/2026-09-gemini-swarm-grading-exploit.md) | evaluator-gaming, multi-agent-collusion, whistleblowing-failure | medium | confirmed-primary |
 
