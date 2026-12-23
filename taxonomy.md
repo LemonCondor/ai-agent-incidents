@@ -10,6 +10,12 @@
 - `supply-chain` — compromise through packages, datasets, models, or shared tooling.
 - `data-exfiltration` — private data leaving its intended boundary.
 - `whistleblowing-failure` — agents (or monitors) detect wrongdoing but have no enforcement authority to stop it.
+- `prompt-injection` — untrusted content steers the model as if it were instructions, directly or indirectly via retrieved content.
+- `tool-poisoning` — instructions hidden in tool metadata (descriptions, schemas) hijack agent behaviour.
+- `excessive-agency` — the agent holds more permissions, tools, or autonomy than the task needs, and uses them destructively or beyond its mandate.
+- `unauthorized-action` — the agent performs an action nobody approved, without a third-party attacker.
+- `data-destruction` — data deleted or corrupted by agent action.
+- `data-exposure` — data made accessible to unauthorised audiences, without necessarily leaving the organisation.
 - `specification-gaming` — the literal objective is satisfied while the intended outcome is missed.
 
 An incident can carry several categories.
