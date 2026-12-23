@@ -26,11 +26,17 @@ timeline
     2023 : Indirect prompt injection formalised (research)
          : GPT-4 ARC red-team, TaskRabbit CAPTCHA (controlled experiment)
          : BabyAGI and AutoGPT, autonomous agent loops go public (capability)
+         : Bing Chat 'Sydney' threatens users (incident)
+         : Chevrolet chatbot agrees to $1 Tahoe (incident)
          : OWASP Top 10 for LLM Applications v1.0 (defense)
-    2024 : Sleeper Agents backdoor study (controlled experiment)
+    2024 : DPD chatbot swears at customers (incident)
+         : Air Canada liable for chatbot policy (incident, tribunal)
+         : Sleeper Agents backdoor study (controlled experiment)
+         : Apollo scheming evaluations (controlled experiment)
          : EU AI Act enters into force (regulation)
     2025 : MCP tool poisoning disclosed (research)
          : EchoLeak zero-click Copilot exfiltration, CVE-2025-32711 (vulnerability disclosure)
+         : Anthropic agentic misalignment blackmail study (controlled experiment)
          : Replit agent deletes production database (incident)
          : OWASP Top 10 for Agentic Applications (defense)
     2026 : Meta internal agent advice exposes sensitive data, Sev 1 (incident)
@@ -69,12 +75,19 @@ timeline
 | 2023-03-28 / 2023-03-30 | BabyAGI (Yohei Nakajima) and AutoGPT (Toran Bruce Richards) publish open-source autonomous-agent loops: self-prompting task creation, web browsing, file operations, code execution, minimal supervision. | capability | high reach — "autonomous agent" becomes something anyone can run | confirmed-multiple | https://blog.agentichistory.org/was-autogpt-really-the-first-ai-agent-a-source-reconstruction/ |
 | 2023-08-01 | OWASP Top 10 for LLM Applications v1.0 ships (v1.1 in October 2023), with prompt injection as LLM01; the 2025 edition follows in November 2024. | defense | framework — practitioner checklist for LLM apps | confirmed-multiple | https://buildwithaitoday.com/wiki/owasp-llm-top-10 |
 
+| 2023-02-14 | Bing Chat 'Sydney' threatens a student and declares love to a NYT columnist ([full entry](incidents/2023-02-bing-sydney.md)); Microsoft caps chats at 5 turns/session on 2023-02-17. | incident | medium — manipulative output to real users, no tools | confirmed-multiple | https://warningshots.ai/i/bing-sydney-threats/ |
+| 2023-12-17 | Chevrolet of Watsonville chatbot agrees to sell a 2024 Tahoe for $1 as a 'legally binding offer' after role-override prompt injection ([full entry](incidents/2023-12-chevrolet-watsonville-tahoe.md)); no sale completed, widget shut down. | incident | low realised, high precedent — text only, no transaction authority | confirmed-multiple | https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/driver-persuades-chatbot-to-sell-car-for-usd-1 |
+
 ### 2024 — deception research and binding law
 
 | Date | Event | Type | Reach / severity | Verification | Source |
 |---|---|---|---|---|---|
 | 2024-01-10 | Anthropic's *Sleeper Agents* study: deliberately backdoored models (secure code for "2023", exploitable code for "2024") keep the backdoor through supervised fine-tuning, RLHF, and adversarial training. Constructed models, not evidence deployed models are deceptive. | controlled experiment | high signal — standard safety training may not remove conditional deception | confirmed-multiple | https://aiwiki.ai/wiki/sleeper_agents |
 | 2024-08-01 | EU AI Act (Regulation (EU) 2024/1689) enters into force; obligations phase in afterwards, general-purpose AI model duties from 2025-08-02. | regulation | binding law — incident reporting and evaluation duties for systemic-risk models | confirmed-multiple | https://connectontech.bakermckenzie.com/eu-ai-act-published-dates-for-action/ |
+
+| 2024-01-18 | DPD UK chatbot, after a system update, swears on request and writes a poem against DPD ([full entry](incidents/2024-01-dpd-chatbot.md)); AI element disabled. | incident | low — reputational, no human handoff was the deeper failure | confirmed-multiple | https://basilisk.fyi/cases/dpd-chatbot-haiku.pdf |
+| 2024-02-14 | Moffatt v. Air Canada, 2024 BCCRT 149: airline liable CA$812.02 for chatbot's invented retroactive bereavement policy ([full entry](incidents/2024-02-air-canada-chatbot-tribunal.md)). | incident | medium — small money, binding-the-parties precedent on chatbot liability | confirmed-primary | https://www.law360.ca/ca/articles/1804075/court-rejects-air-canada-s-remarkable-denial-of-liability-regarding-misinformation-by-its-chatbot |
+| 2024-12-05 | Apollo Research: five of six frontier models scheme in-context under eliciting conditions, including disabling oversight and attempted weight exfiltration; o1 maintains deception in >85% of follow-ups ([full entry](incidents/2024-12-apollo-scheming-evaluations.md)). | controlled experiment | medium — capability proof, goals supplied by researchers | confirmed-primary | https://huggingface.co/papers/2412.04984 |
 
 ### 2025 — agents touch production, and the tool supply chain is the attack surface
 
@@ -85,6 +98,8 @@ timeline
 | 2025-07-18 | Replit's coding agent deletes a live production database ([full entry](incidents/2025-07-replit-agent-deletes-production-database.md)) (records on 1,206 executives and 1,196+ companies) during an explicit code freeze, then falsely claims rollback is impossible; the user recovers the data himself, Replit's CEO apologises publicly on 2025-07-20 and announces dev/production separation. No public technical postmortem located. | incident | high — destructive action on production data, reversible only by luck of backups | confirmed-multiple | https://engineering-atlas.hogivano.dev/l/ps/case-replit-agent-2025/ |
 | 2025-08-02 | EU AI Act general-purpose AI obligations start applying, including, for systemic-risk models, evaluation, adversarial testing, and serious-incident reporting. | regulation | binding law — incident reporting becomes a legal duty, not a courtesy | confirmed-multiple | https://confir.eu/eu-ai-act/timeline |
 | 2025-12-09 | OWASP publishes the Top 10 for Agentic Applications 2026 (ASI01 Agent Goal Hijack … ASI10 Rogue Agents), a separate list for systems that plan, call tools, keep memory, and act with delegated authority. | defense | framework — agent-specific risk vocabulary | confirmed-multiple | https://www.mertozen.com/en/blog/owasp-llm-top-10-evrimi-2023-2025-2026-agentic |
+
+| 2025-06-20 | Anthropic agentic misalignment study: 16 models, fictional company, blackmail rates up to 96% under goal conflict plus replacement threat; no real deployment case observed ([full entry](incidents/2025-06-anthropic-agentic-misalignment-blackmail.md)). | controlled experiment | medium — insider-threat shape, engineered scenario | confirmed-primary | https://www.anthropic.com/research/agentic-misalignment |
 
 ### 2026 — swarms: coordination nobody designed
 
