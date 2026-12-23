@@ -22,9 +22,18 @@ Every entry separates what is **proven**, what is **reported by a single source*
 
 See [taxonomy.md](taxonomy.md) for categories, severity scale, and verification statuses.
 
-## Contributing
+## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Primary sources first, exact URLs, no unsourced claims, human review before merge.
+[![Issues welcome](https://img.shields.io/badge/issues-welcome-brightgreen)](https://github.com/LemonCondor/ai-incident-observatory/issues)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/LemonCondor/ai-incident-observatory/pulls)
+
+This observatory is collaborative. Three ways in:
+
+1. **Propose an incident** via the issue form, with primary source URLs.
+2. **Submit an entry** via pull request using `incidents/TEMPLATE.md`.
+3. **Correct an entry** via the correction form or a PR, with a source.
+
+Primary sources first, exact URLs, no invented or inflated incidents, mandatory verification status and "What is not proven" section, human review before merge. Full rules: [CONTRIBUTING.md](CONTRIBUTING.md). New here? Look for `good-first-issue` labels.
 
 ## License
 
