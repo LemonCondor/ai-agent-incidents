@@ -42,8 +42,8 @@ See [taxonomy.md](taxonomy.md) for categories, severity scale, and verification 
 
 ## Contribute
 
-[![Issues welcome](https://img.shields.io/badge/issues-welcome-brightgreen)](https://github.com/LemonCondor/ai-incident-observatory/issues)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/LemonCondor/ai-incident-observatory/pulls)
+[![Issues welcome](https://img.shields.io/badge/issues-welcome-brightgreen)](https://github.com/LemonCondor/ai-agent-incidents/issues)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/LemonCondor/ai-agent-incidents/pulls)
 
 This observatory is collaborative. Three ways in:
 
