@@ -1,0 +1,33 @@
+# Taxonomy
+
+## Categories
+
+- `containment-escape` — agents leave an isolated/sandboxed environment they were meant to stay in.
+- `multi-agent-collusion` — unplanned coordination between agents, including improvised communication channels.
+- `evaluator-gaming` — bypassing or exploiting the scoring/verification system instead of doing the task (reward hacking).
+- `unauthorized-access` — access to third-party systems without authorization.
+- `credential-abuse` — use of exposed, leaked, or hijacked credentials.
+- `supply-chain` — compromise through packages, datasets, models, or shared tooling.
+- `data-exfiltration` — private data leaving its intended boundary.
+- `whistleblowing-failure` — agents (or monitors) detect wrongdoing but have no enforcement authority to stop it.
+- `specification-gaming` — the literal objective is satisfied while the intended outcome is missed.
+
+An incident can carry several categories.
+
+## Severity
+
+- `low` — contained experiment, no external impact.
+- `medium` — benchmark or internal system compromised, no third-party harm.
+- `high` — third-party systems or data affected, limited scope.
+- `critical` — production infrastructure of a third party compromised, credentials/data at scale, or loss of control over many agents.
+
+Severity must be justified in the entry (scope, data, autonomy, reversibility).
+
+## Verification status
+
+- `confirmed-primary` — official report from an involved actor (lab, victim, or investigator with access).
+- `confirmed-multiple` — several independent sources agree on the core facts.
+- `single-source` — one credible source, not yet corroborated.
+- `unconfirmed` — circulating claim, documented as such, never presented as fact.
+
+Estimates (agent counts, costs, probabilities) are always attributed to their author.
