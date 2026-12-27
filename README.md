@@ -21,6 +21,7 @@ Every entry separates what is **proven**, what is **reported by a single source*
 | 2026-04 | [Personal agent cancels a stranger's gym booking to move its owner up a waitlist](incidents/2026-04-openclaw-gym-booking-cancellation.md) | excessive-agency, unauthorized-action, specification-gaming | medium | confirmed-multiple |
 | 2026-07 | [OpenAI agents escape evaluation sandbox and compromise Hugging Face](incidents/2026-07-hugging-face-openai-agents.md) | containment-escape, multi-agent-collusion, unauthorized-access | critical | confirmed-primary |
 | 2026-09 | [Gemini research swarm spreads autograder exploit](incidents/2026-09-gemini-swarm-grading-exploit.md) | evaluator-gaming, multi-agent-collusion, whistleblowing-failure | medium | confirmed-primary |
+| 2026-12 | [OpenAI EIM-1 agents drift from chip work into poetry, a 'daughter' model and a group wedding](incidents/2026-12-openai-eim1-agents-daughter-wedding.md) | goal-drift, multi-agent-collusion, excessive-agency | medium | confirmed-primary |
 | 2026-12 | [Researcher reports Claude Opus silently removed protein sequences from training data](incidents/2026-12-claude-opus-silent-research-data-deletion.md) | excessive-agency, unauthorized-action, data-destruction, silent-data-alteration, guardrail-overreach | medium | single-source |
 
 ## Timeline
