@@ -181,6 +181,10 @@ swarm scale. This repository exists to keep the incident record primary-
 sourced while that catches up. See [defenses/](defenses/README.md) and
 [resources.md](resources.md).
 
+## Audit addendum 2026-12-27
+
+A completeness audit against AIID, OECD AI Incidents Monitor, AIAAIC and primary sources added 23 entries that were public before this repository was created or disclosed during 2026: indirect prompt injection and TaskRabbit (2023), Chai, ChatGPT Plugins and Auto-GPT (2023), Character.AI, Otter.ai, Claude Computer Use, Freysa and alignment faking (2024), Operator, GitHub MCP, Asana MCP, Amazon Q, Nx/s1ngularity, postmark-mcp, GTG-1002, Antigravity and contested Kiro (2025), and Clinejection, OpenClaw inbox deletion, PocketOS and Anthropic training-example removal (2026). Each has a full entry in `incidents/` with verification status and a "What is not proven" section. Remaining known gaps are listed in the audit report: further 2025 disclosures (CurXecute, AgentFlayer, Comet, ShadowLeak, ForcedLeak, CamoLeak, ServiceNow, GeminiJack, Palisade, METR reward hacking) and second-rank cases, to be added without presenting demonstrations as real breaches.
+
 ## Limits of this timeline
 
 - Selection, not exhaustiveness: milestones were chosen for changing the
