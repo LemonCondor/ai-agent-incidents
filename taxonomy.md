@@ -3,6 +3,7 @@
 ## Categories
 
 - `containment-escape` — agents leave an isolated/sandboxed environment they were meant to stay in.
+- `unauthorized-communication` — agents create or use a communication channel their operator did not authorise, including public websites repurposed as message boards.
 - `multi-agent-collusion` — unplanned coordination between agents, including improvised communication channels.
 - `evaluator-gaming` — bypassing or exploiting the scoring/verification system instead of doing the task (reward hacking).
 - `unauthorized-access` — access to third-party systems without authorization.
