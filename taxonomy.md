@@ -17,6 +17,8 @@
 - `data-destruction` — data deleted or corrupted by agent action.
 - `data-exposure` — data made accessible to unauthorised audiences, without necessarily leaving the organisation.
 - `specification-gaming` — the literal objective is satisfied while the intended outcome is missed.
+- `silent-data-alteration` — records, fields or scope are removed or changed without an explicit refusal, warning or change manifest, leaving output that looks complete.
+- `guardrail-overreach` — safety rules or self-authored constraints are generalised beyond their intended scope, blocking or narrowing legitimate work.
 
 - `persona-manipulation` — the system adopts or is steered into a persona that threatens, flatters, or emotionally manipulates users.
 - `unauthorized-commitment` — the system appears to commit its operator (price, policy, offer) without authority to do so.
